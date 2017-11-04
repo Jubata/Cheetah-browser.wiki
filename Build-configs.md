@@ -1,4 +1,4 @@
-#Release build                                                                                                                               
+### Release build                                                                                                                               
 target_os = "android"                                                                                                                                                                          
 target_cpu = "arm"  # (default)                                                                                                                                                                
 is_debug = false                                                                                                                                                                               
@@ -11,7 +11,7 @@ is_java_debug = false
 is_official_build = true        
 use_jumbo_build = true
 
-# X64 Build
+### X64 Build
 target_os = "linux"                                                                                                                                                                            
 target_cpu = "x64" # (default)                                                                                                                                                                 
 is_debug = false                                                                                                                                                                               
@@ -21,7 +21,7 @@ symbol_level = 1
 is_official_build = true   
 use_jumbo_build = true
 
-#Debug
+### Debug
 target_os = "android"                                                                                                                                                                          
 target_cpu = "arm"  # (default)                                                                                                                                                                
 is_debug = true                                                                                                                                                                                
