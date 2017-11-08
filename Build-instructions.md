@@ -23,6 +23,7 @@ cd src
 `gclient runhooks`  
 ### Setting up the build  
 ```
+mkdir out/Release
 touch out/Release/args.gn  
 cat << EOF > out/Release/args.gn
 target_os = "android"
