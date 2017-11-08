@@ -40,4 +40,7 @@ use_jumbo_build = true
 EOF
 ```
 ### Build Cheetah-browser
-`ninja -C out/Default chrome_public_apk`  
+```
+gn gen out/Release
+ninja -C out/Default chrome_public_apk
+```
