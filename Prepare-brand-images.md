@@ -1,6 +1,6 @@
 The following script creates application brand icons.  
 Put the script into _chrome/android/java/res_cheetah/prepare_images.sh_  
-Put _cheetah.png_, _cheetah_single_page.png_, _cheetah_shortcut.png_ into the same folder. _Cheetah.png_ must me rectangular at least 520x520.
+Put _cheetah.png_, _cheetah_single_page.png_, _cheetah_shortcut.png_ into the same folder. _Cheetah.png_ must me rectangular with the size at least 520x520.
 ```
 #!/bin/sh
 
