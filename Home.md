@@ -4,6 +4,7 @@ Welcome to the Cheetah-browser wiki!
 [[Build instructions|Build instructions]]  
 [[Build Configs|Build Configs]]  
 [[Logging|Logging]]  
+[[Remote build|Remote build]]  
 
 ### Branding
 [[Prepare brand images|Prepare brand images]]  
