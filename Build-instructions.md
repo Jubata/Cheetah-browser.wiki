@@ -42,5 +42,5 @@ EOF
 ### Build Cheetah-browser
 ```
 gn gen out/Release
-ninja -C out/Default chrome_public_apk
+ninja -C out/Release chrome_public_apk
 ```
