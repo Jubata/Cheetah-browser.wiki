@@ -11,4 +11,4 @@ git fetch chromium --tags
 git checkout 62.0.3202.84
 git merge-recursive $(git merge-base chromium/master cheetah/master) -- 62.0.3202.84 cheetah/master
 ```
-The code will put all changes in one merge commit. For more details see [[git-merge.sh|https://github.com/git/git/blob/master/contrib/examples/git-merge.sh]] 
+The code will put all changes in one merge commit. No separate Cheetah commits will not be created. For more details see [[git-merge.sh|https://github.com/git/git/blob/master/contrib/examples/git-merge.sh]] 
