@@ -1,4 +1,4 @@
-Welcome to the Cheetah-browser wiki!
+Welcome to the Cheetah wiki!
 
 ### Maintenance
 [[Build instructions|Build instructions]]  
