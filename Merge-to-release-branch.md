@@ -1,4 +1,4 @@
-The Cheetah master branch contains commits from two sources: Chromium and Cheetah.  
+Cheetah's master branch contains commits from two sources: Chromium and Cheetah.  
 In order to apply Cheetah commits to Chromium release branch we need to make 3 way merge. Evidently we need to use common ancestor between (merged) master Chromium and master Cheetah commits.
 ### Common ancestor
 `git merge-base chromium/master origin/master`
