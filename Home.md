@@ -10,3 +10,6 @@ Welcome to the Cheetah-browser wiki!
 [[Prepare brand images|Prepare brand images]]  
 [[Replace brand strings in Grit files|Replace brand strings in Grit files]]  
 [[Auto translate strings in grd files|Auto translate strings in grd files]]  
+
+### Releasing 
+[[Merge to release branch|Merge to release branch]]
