@@ -12,4 +12,7 @@ Welcome to the Cheetah wiki!
 [[Auto translate strings in grd files|Auto translate strings in grd files]]  
 
 ### Releasing 
-[[Merge to release branch|Merge to release branch]]
+[[Merge to release branch|Merge to release branch]]  
+
+###Other
+[[Useful links|Useful links]]
