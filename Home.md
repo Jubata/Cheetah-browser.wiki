@@ -14,5 +14,5 @@ Welcome to the Cheetah wiki!
 ### Releasing 
 [[Merge to release branch|Merge to release branch]]  
 
-###Other
+### Other 
 [[Useful links|Useful links]]
