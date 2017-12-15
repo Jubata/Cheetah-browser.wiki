@@ -1,0 +1,2 @@
+[[play video in background|https://github.com/brave/browser-android-tabs/commit/979f28b5e21a4dab9e98c4905d19ecea8003fa26]]  
+[[allow play audio in background|https://github.com/brave/browser-android-tabs/commit/87d87809d208fd15ec82c08aa6cb2dce93f07df7]]  
