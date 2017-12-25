@@ -9,7 +9,7 @@ export PATH="$PATH:/path/to/depot_tools"
 1. Make directory for the project  
 `mkdir cheetah-browser && cd cheetah-browser`  
 2. Generate .gclient file  
-`gclient config --name src git@github.com:Jubata/Cheetah-browser.git`  
+`gclient config --name src https://github.com/Jubata/Cheetah-browser.git`  
 3. Tell gclient we want android dependecies  
 `echo target_os = [\'android\'] >> .gclient`  
 4. Run gclient sync to fetch Cheetah-browser source code and dependencies  
